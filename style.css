@@ -1,0 +1,86 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: lightblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body > div {
+    width: 500px;
+    height: 700px;
+    background-color: white;
+    border: 1px solid gray;
+    border-radius: 10px;
+}
+p {
+    margin-bottom: 20px;
+}
+
+form > div {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+}
+
+body > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.row-div {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.row-div input {
+    width: 40%;
+    height: 30px;
+}
+
+div input {
+    height: 30px;
+}
+
+select {
+    height: 30px;
+    width: 30%;
+}
+
+.buttons-div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.buttons-div button {
+    width: 100px;
+    height: 30px;
+    line-height: 30px;
+}
+
+#accession-start {
+    color: white;
+    background-color: rgb(0, 217, 255);
+    border: 1px solid black;
+    border-radius: 5px;
+    box-shadow: 1px 1px 3px gray;
+}
+
+#accession-end {
+    color: white;
+    background-color: rgb(255, 208, 0);
+    border: 1px solid black;
+    border-radius: 5px;
+    box-shadow: 1px 1px 3px gray;
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>회원가입</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div>
+        <h1>회원가입</h1>
+        <p>회원이 되어 다양한 혜택을 경험해 보세요!</p>
+        <form action="./Nothing.js" method="post">
+            <div>
+                <label for="user-id">아이디</label>
+                <input type="text" id="user-id" name="user_id" placeholder="아이디 입력(6~20자)" maxlength="20" minlength="6" title="사용할 수 없는 아이디입니다" required>
+            </div>
+            <div>
+                <label for="user-pw">비밀번호</label>
+                <input type="password" id="user-pw" name="user_pw" placeholder="비밀번호 입력 (문자, 숫자, 특수문자 포함 8~20자)" pattern="^(?=.*[A-Za-z])(?=.*\d)(?=.*[@$!%*#?&])[A-Za-z\d@$!%*#?&]{8,}$" required minlength="8" maxlength="20" title="20자 이내의 비밀번호를 입력해주세요">
+            </div>
+            <div>
+                <label for="confrim-pw">비밀번호 확인</label>
+                <input type="password" id="confrim-pw" name="confrim_pw" placeholder="비밀번호 재입력" required title="비밀번호를 입력해주세요">
+            </div>
+            <div>
+                <label for="user-name">이름</label>
+                <input type="text" id="user-name" name="user_name" placeholder="이름을 입력해주세요" required>
+            </div>
+            <div>
+                <label for="user-phone-number">전화번호</label>
+                <input type="text" id="user-phone-number" name="user_phone_number" placeholder="휴대폰 번호 입력 ('-' 제외 11자리 입력)" required>
+            </div>
+            <label for="user-email-front">이메일</label>
+            <div class="row-div">
+                <input type="email" id="user-email-front" name="user_email_front" placeholder="이메일 주소" required>
+                <label for="user-email-back">@</label>
+                <input type="email" id="user-email-back" name="user_email_back" placeholder="naver.com" required>
+            </div>
+            <label>생년월일</label>
+            <div class="row-div">
+                <select name="birth-year" required>
+                    <option selected disabled>년도</option>
+                    <option value="2000">2000</option>
+                    <option value="2001">2001</option>
+                    <option value="2002">2002</option>
+                </select>
+
+                <select name="birth-month" required>
+                    <option selected disabled>월</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                </select>
+
+                <select name="birth-date" required>
+                    <option selected disabled>일</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                </select>
+            </div>
+            <div class="buttons-div">
+                <button id="accession-start" type="submit">가입하기</button>
+                <button id="accession-end" type="reset">가입취소</button>
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>
